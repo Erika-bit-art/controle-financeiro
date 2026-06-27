@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Controle Financeiro</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>💰 Controle Financeiro</h1>
+
+    <input type="text" id="descricao" placeholder="Descrição">
+
+    <input type="number" id="valor" placeholder="Valor">
+
+    <select id="categoria">
+        <option value="Alimentação">Alimentação</option>
+        <option value="Transporte">Transporte</option>
+        <option value="Lazer">Lazer</option>
+    </select>
+    <input type="number" id="orcamento" placeholder="Orçamento Total" >
+
+
+
+    <button id="btnAdicionar">
+      Adicionar Despesa
+    </button>
+
+    <button id="btnOrdenar">Ordenar por Maior Gasto</button>
+
+    <div id="lista"></div>
+
+    <div id="estatisticas"></div>
+
+
+    <canvas id="graficoDespesas" width="400" height="200"></canvas>
+
+
+  </div>
+
+  <script src="app.js"></script>
+
+
+</body>
+</html>
